@@ -1,0 +1,15 @@
+---
+description: go-aliyun 库修改约定（阿里云 Green 内容安全，非支付宝）
+globs:
+  - "go-aliyun/**/*"
+---
+
+# go-aliyun
+
+事实源 [CLAUDE.md](../../CLAUDE.md)；通用规范 [docs/GO_LIBS.md](../../../docs/GO_LIBS.md)。
+
+- 阿里云 **Green** 文本/图片反垃圾；与 go-alipay 无关。
+- 入口 `NewClient` / `NewGreenAPI` → `API`：`CheckText`、`CheckImage`；ACS HMAC-SHA1 + JSON POST。
+- 依赖 go-httplib；约束：Config 注入、无 viper/env/Fatal/单例、ctx 贯穿、密钥禁入日志。
+- 签名/路径语义变更 → CHANGELOG + major + 提醒打 tag。
+- 测试用 httptest（`Host` 指向 mock 服务）。
