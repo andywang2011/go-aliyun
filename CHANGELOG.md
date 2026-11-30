@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-11-30
+
+
+### Added
+
+- `signer` subpackage: ACS3-HMAC-SHA256 request signing (stdlib only). Callers such as
+  go-kyc may switch after a tagged release; go-kyc keeps its local ACS3 helper for now.
+
+
 ## [0.2.2] - 2026-11-29
 
 ### Added

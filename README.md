@@ -1,6 +1,6 @@
 # go-aliyun
 
-Alibaba Cloud Green content moderation client for Go.
+Alibaba Cloud Green content moderation client for Go. See `signer` for ACS3-HMAC-SHA256.
 
 ## Install
 
